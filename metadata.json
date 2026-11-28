@@ -1,0 +1,91 @@
+{
+  "enable_motion": true,
+  "observe_seconds": null,
+  "params": {
+    "camera": {
+      "calibration_file": "config/camera_calibration.yaml",
+      "min_interval_s": 0.08,
+      "offset_xy_m": [
+        0.0,
+        0.0
+      ],
+      "show_feed": true,
+      "yaw_offset_deg": 0.0
+    },
+    "experiment": {
+      "barrier_x_m": 3.5,
+      "setup_verified": true,
+      "start_heading_deg": 0.0,
+      "start_xy_m": [
+        0.0,
+        0.13
+      ],
+      "tag_family": "tag36h11",
+      "tag_id": 3,
+      "tag_size_m": 0.15,
+      "tag_xy_m": [
+        2.0,
+        0.5
+      ],
+      "tof_offset_x_m": 0.1
+    },
+    "filter": {
+      "bearing_sigma_rad": 0.02,
+      "covariance_update": "short",
+      "gate_nis": 3.84,
+      "input_variance": [
+        0.25,
+        1.0
+      ],
+      "max_dt_s": 0.25,
+      "odometry_variance": [
+        0.0025,
+        0.01
+      ],
+      "odometry_yaw_bias_radps": -0.022,
+      "process_density": [
+        0.0001,
+        0.0001,
+        0.0001,
+        0.0025,
+        0.01
+      ],
+      "speed_model": "odometry",
+      "start_sigma_heading_deg": 3.0,
+      "start_sigma_omega_radps": 0.05,
+      "start_sigma_speed_mps": 0.05,
+      "start_sigma_xy_m": 0.03
+    },
+    "motion": {
+      "control_rate_hz": 20.0,
+      "enable_motion": false,
+      "forward_speed_mps": 0.14,
+      "max_duration_s": 40.0,
+      "max_travel_m": 4.0,
+      "odom_timeout_s": 1.0,
+      "ramp_accel_mps2": 0.2,
+      "settle_s": 0.5,
+      "settle_timeout_s": 3.0,
+      "start_countdown_s": 3.0,
+      "stationary_angular_radps": 0.06,
+      "stationary_linear_mps": 0.01
+    },
+    "output": {
+      "results_dir": "~/ros2_ws/src/phase4/results"
+    },
+    "stop": {
+      "consecutive_readings": 2,
+      "hard_stop_distance_m": 0.12,
+      "stop_distance_m": 0.2,
+      "tof_timeout_s": 1.0
+    },
+    "topics": {
+      "cmd_topic": "cmd_vel",
+      "image_topic": "camera/image_color",
+      "tof_topic": "range_0",
+      "wheel_topic": "joint_states_p"
+    }
+  },
+  "run_label": "r1",
+  "synthetic": false
+}

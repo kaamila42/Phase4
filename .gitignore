@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+build/
+install/
+log/
+.pytest_cache/
+# Real trial data are small and are part of the submission, so results/ IS tracked.
+# Synthetic dry-run output must never be mixed into the report:
+results/synthetic/
+*.zip

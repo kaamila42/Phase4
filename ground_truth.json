@@ -1,0 +1,8 @@
+{
+  "x": 3.19,
+  "y": -0.15,
+  "y_source": "tape: front-guard centre to the tape line (operator measurement)",
+  "x_source": "tape",
+  "guard_to_box_m": 0.31,
+  "x_note": "front guard to the end-box face, measured with the tape at the stop; x = 3.5 - gap"
+}
